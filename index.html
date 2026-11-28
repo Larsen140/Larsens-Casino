@@ -76,7 +76,9 @@ body.bw-on .liquid i{animation-play-state:paused}
 
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Playfair+Display:ital,wght@0,700;0,900;1,500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Playfair+Display:ital,wght@0,700;0,900;1,500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Playfair+Display:ital,wght@0,700;0,900;1,500&display=swap"></noscript>
 <style>
 /* Layout: one-screen app — glass header, scrolling content, floating glass tab bar; liquid blobs drift behind frosted panels */
 :root{
@@ -1027,6 +1029,7 @@ button,a,[data-act],[data-tab]{touch-action:manipulation;-webkit-tap-highlight-c
 .row.done .title{transition:color .3s}
 @media (prefers-reduced-motion:reduce){.enter>*,.enter .pop-in,.check.pop,.curve polyline.draw,.tab[aria-selected="true"] svg.i,.toast:not([hidden]){animation:none!important}.btn,.chip,.card,.day,.preset,.check,.icon-btn{transition:none}}
 </style>
+<style id="touch-44">/* Tippflaechen mind. 44 px, nur auf Touch-Geraeten (V032) */@media (pointer:coarse){.bj-ico,.fb-ico{min-width:44px;min-height:44px}.cz-seg button,.bj-btn,.rl-cell,.ok-stake,.btn,.ch-hbtn,.ch-sugg button{min-height:44px}.bj-chips{gap:3px}.bj-chip,.bj-chips:has(.c1000)>.bj-chip{min-width:44px;min-height:44px;max-width:max(44px,calc((100cqw - 74px)/7))}.fb-cols{gap:0}.fb-cols button:not(.orig){position:relative;width:44px;height:44px;border:0;background:none;box-shadow:none}.fb-cols button:not(.orig)::before{content:"";position:absolute;inset:11px;box-sizing:border-box;border-radius:50%;border:2px solid rgba(255,255,255,.25);background:var(--c)}.fb-cols button:not(.orig)[aria-pressed=true]::before{border-color:#fff;box-shadow:0 0 0 2px #f2c230}.fb-ov.blocky .fb-cols button:not(.orig)::before{border-radius:3px}.fb-cols button.orig{margin-inline:4px}.ch-copy,.fb-mapline button,.fb-cols button.orig,a[href^="mailto:"]{position:relative}.ch-copy::after,.fb-mapline button::after,.fb-cols button.orig::after,a[href^="mailto:"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;margin-top:-22px}.color input[type=color]{box-sizing:border-box;width:44px;height:44px;padding:3px;margin:-3px}.field input[type=range]{height:44px;margin-block:-14px}}</style>
 </head>
 <body>
 <div id="boot-splash" aria-label="Lädt"><img src="icon-180.png" alt=""><b>Larsens Casino</b><div class="bs-dots"><i></i><i></i><i></i></div></div>
@@ -2846,6 +2849,7 @@ function fbSettings(){const b=fbS();
   </section>`}
 /* ---------- Updates tab (only Larsens Casino): newest first, one entry per release ---------- */
 const UPDATES=[
+  {v:'4.7',d:'28.11.2026',t:'Schneller und leichter zu tippen',items:[['f','Die App startet schneller: Sie wartet beim Öffnen nicht mehr auf die Schriften aus dem Internet.'],['f','Am Handy sind alle Knöpfe, Chips, Roulette-Felder, Farbtupfer und Links jetzt mindestens 44 Pixel groß und lassen sich leichter treffen. Spiele und Gewinnchancen bleiben genau gleich.']]},
   {v:'4.6',d:'26.11.2026',t:'Update-Benachrichtigungen',items:[['n','Neu in den Optionen: Update-Benachrichtigungen. Einmal einschalten und du bekommst eine Nachricht aufs Handy, sobald es ein neues Update gibt.']]},
   {v:'4.5',d:'15.11.2026',t:'Aktuelle Codes',items:[['n','Oben im Updates-Tab stehen jetzt alle Codes, die du gerade einlösen kannst, mit Betrag und Ablaufdatum. Ein Tipp auf „Einlösen“ und das Geld ist sofort da.'],['n','Abgelaufene Codes werden noch kurz als abgelaufen angezeigt und verschwinden dann von selbst.']]},
   {v:'4.4',d:'13.11.2026',t:'Glücksrad: etwas mehr Glück',items:[['n','Am Glücksrad landest du jetzt etwas öfter auf einem Gewinnfeld.']]},
